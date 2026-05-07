@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>有吃有喝 小食堂 - Little Canteen</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&family=Noto+Serif+SC:wght@700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/style.css">
+  </head>
+  <body>
+    <nav class="navbar">
+      <div class="logo">
+        <span class="cn">有吃有喝</span>
+        <span class="en">Little Canteen</span>
+      </div>
+      <ul class="nav-links">
+        <li><a href="#hero">Inicio</a></li>
+        <li><a href="#menu">Menú</a></li>
+      </ul>
+    </nav>
+
+    <header id="hero" class="hero">
+      <div class="hero-bg" style="background-image: url('/hero.png')"></div>
+      <div class="hero-overlay"></div>
+      <div class="hero-content">
+        <h2 class="subtitle">Food and drinks available</h2>
+        <h1 class="title-cn">有吃有喝 <br> 小食堂</h1>
+        <p class="description">Authentic Chinese Snacks & Refreshing Beverages</p>
+        <a href="#menu" class="btn-primary">Ver Menú</a>
+      </div>
+    </header>
+
+    <main id="menu" class="menu-section">
+      <div class="container">
+        <h2 class="section-title">Nuestro Menú</h2>
+        
+        <div class="menu-grid">
+          <!-- Bebidas -->
+          <div class="menu-category" data-category="bebidas">
+            <div class="category-header">
+              <div class="category-image" style="background-image: url('/beverage.png')"></div>
+              <h3>BEBIDAS <span class="cn-text">饮料</span></h3>
+            </div>
+            <ul class="menu-list">
+              <li>
+                <div class="item-info">
+                  <h4>Milk Tea</h4>
+                  <p class="price">S/. 10</p>
+                </div>
+              </li>
+              <li>
+                <div class="item-info">
+                  <h4>Fruit Tea</h4>
+                  <p class="price">S/. 12</p>
+                </div>
+              </li>
+              <li>
+                <div class="item-info">
+                  <h4>Fresa & Limón</h4>
+                  <p class="price">S/. 12</p>
+                </div>
+              </li>
+              <li>
+                <div class="item-info">
+                  <h4>Mango & Limón</h4>
+                  <p class="price">S/. 12</p>
+                </div>
+              </li>
+              <li>
+                <div class="item-info">
+                  <h4>Maracuyá & Limón</h4>
+                  <p class="price">S/. 12</p>
+                </div>
+              </li>
+              <li>
+                <div class="item-info">
+                  <h4>Naranja Coco</h4>
+                  <p class="price">S/. 12</p>
+                </div>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Bocadito -->
+          <div class="menu-category" data-category="bocadito">
+            <div class="category-header">
+              <div class="category-image" style="background-image: url('/snack.png')"></div>
+              <h3>BOCADITO <span class="cn-text">点心</span></h3>
+            </div>
+            <ul class="menu-list">
+              <li>
+                <div class="item-info">
+                  <h4>Primavera</h4>
+                  <p class="price">S/. 6</p>
+                </div>
+              </li>
+              <li>
+                <div class="item-info">
+                  <h4>Shaomai</h4>
+                  <p class="price">S/. 6</p>
+                </div>
+              </li>
+              <li>
+                <div class="item-info">
+                  <h4>Bolas de Carne</h4>
+                  <p class="price">S/. 6</p>
+                </div>
+              </li>
+              <li>
+                <div class="item-info">
+                  <h4>Bola de Langostino</h4>
+                  <p class="price">S/. 8</p>
+                </div>
+              </li>
+              <li>
+                <div class="item-info">
+                  <h4>Pollo Frito</h4>
+                  <p class="price">S/. 10</p>
+                </div>
+              </li>
+              <li>
+                <div class="item-info">
+                  <h4>Bola de Pescado</h4>
+                  <p class="price">S/. 6</p>
+                </div>
+              </li>
+              <li>
+                <div class="item-info">
+                  <h4>Bola de Chancho</h4>
+                  <p class="price">S/. 6</p>
+                </div>
+              </li>
+              <li>
+                <div class="item-info">
+                  <h4>Suikao</h4>
+                  <p class="price">S/. 10</p>
+                </div>
+              </li>
+              <li>
+                <div class="item-info">
+                  <h4>Especial</h4>
+                  <p class="price">S/. 12</p>
+                </div>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Combo -->
+          <div class="menu-category wide" data-category="combo">
+            <div class="category-header">
+              <h3>COMBO <span class="cn-text">套餐</span></h3>
+            </div>
+            <ul class="menu-list two-cols">
+              <li>
+                <div class="item-info">
+                  <h4>Milk Tea + Pollo Frito</h4>
+                  <p class="price">S/. 15</p>
+                </div>
+              </li>
+              <li>
+                <div class="item-info">
+                  <h4>Milk Tea + Bola Frito (Pescado/Carne)</h4>
+                  <p class="price">S/. 13</p>
+                </div>
+              </li>
+              <li>
+                <div class="item-info">
+                  <h4>Fruit Tea + Pollo Frito</h4>
+                  <p class="price">S/. 17</p>
+                </div>
+              </li>
+              <li>
+                <div class="item-info">
+                  <h4>Fruit Tea + Bola Frito</h4>
+                  <p class="price">S/. 15</p>
+                </div>
+              </li>
+              <li>
+                <div class="item-info">
+                  <h4>Milk Tea + Suikao Frito</h4>
+                  <p class="price">S/. 15</p>
+                </div>
+              </li>
+              <li>
+                <div class="item-info">
+                  <h4>Milk Tea + 3 Shaomai</h4>
+                  <p class="price">S/. 13</p>
+                </div>
+              </li>
+              <li>
+                <div class="item-info">
+                  <h4>Milk Tea + 3 Primavera</h4>
+                  <p class="price">S/. 13</p>
+                </div>
+              </li>
+              <li>
+                <div class="item-info">
+                  <h4>Fruit Tea + Primavera</h4>
+                  <p class="price">S/. 15</p>
+                </div>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Sopas -->
+          <div class="menu-category wide" data-category="sopas">
+            <div class="category-header">
+              <h3>SOPAS <span class="cn-text">汤</span></h3>
+            </div>
+            <ul class="menu-list two-cols">
+              <li>
+                <div class="item-info">
+                  <h4>Bola de Pescado</h4>
+                  <p class="price">S/. 10</p>
+                </div>
+              </li>
+              <li>
+                <div class="item-info">
+                  <h4>Bola de Carne</h4>
+                  <p class="price">S/. 10</p>
+                </div>
+              </li>
+              <li>
+                <div class="item-info">
+                  <h4>Bola de Langostino</h4>
+                  <p class="price">S/. 12</p>
+                </div>
+              </li>
+              <li>
+                <div class="item-info">
+                  <h4>Suikao</h4>
+                  <p class="price">S/. 10</p>
+                </div>
+              </li>
+              <li>
+                <div class="item-info">
+                  <h4>Especial</h4>
+                  <p class="price">S/. 15</p>
+                </div>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <footer>
+      <div class="footer-content">
+        <h2 class="logo-text">有吃有喝 小食堂</h2>
+        <p>Food and drinks available • Little Canteen</p>
+        <p class="copyright">© 2026 小食堂. Todos los derechos reservados.</p>
+      </div>
+    </footer>
+
+    <script type="module" src="/main.js"></script>
+  </body>
+</html>
